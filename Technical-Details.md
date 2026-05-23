@@ -1,6 +1,6 @@
 ### Custom Spawners
 
-TLDR; `NetworkObjects` are really fragile and you need to copy the exact one from the kit for custom spawners.
+TLDR; `NetworkObjects` are really fragile and you need to copy the exact one from the kit (or at least its metadata) to use for custom spawners.
 
 I have no idea if FishNet can work for mods (I don't think so?), but my current setup of the map kit doesn't use any of its editor features at all. As of writing, thankfully the only prefab in the map kit with a `NetworkObject` is the item spawner. 
 
