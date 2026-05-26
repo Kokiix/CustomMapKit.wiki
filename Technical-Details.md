@@ -1,7 +1,3 @@
-### Custom Spawners
-
-I have no idea if FishNet can work for mods (I don't think so?), but my current setup of the map kit doesn't use any of its editor features at all. Normally when building a game with FishNet, the editor features will write some hidden properties into each particular `NetworkObject` component (which can be seen in the text data of the prefab/scene). In this case, the `NetworkObject` on the spawner NEEDS to know that there is (or will be) an `ItemSpawner` component on the same object that inherits from `NetworkBehavior`. A new `NetworkObject` component created without FishNet editor features will not have this data, and will cause the `ItemBehavior`'s `NetworkBehavior` to become null; therefore new spawners need to copy the NOB from the spawner in the test map.
-
 ### Custom Shaders
 
 Unity only builds shaders for one platform / graphics backend at a time by default (set by `BuildTarget` in the bundle build script). My primary solution to this is to swap for in game shaders, which are always correct, but that obviously won't work for custom shaders. Editing your Unity settings to build for both OpenGL/Vulkan may work (needs confirmation). If you do this, you'll need to take the affected materials out of a `_resources` bundle so the loader doesn't try to swap those.
