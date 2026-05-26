@@ -4,5 +4,5 @@ Unity only builds shaders for one platform / graphics backend at a time by defau
 
 ### Custom Bundle Build Scripts
 
-- Ignore the shared bundle
-- Call the FishnetBuild method that the original bundle does
+- Ignore the `shared` bundle
+- Call the same method from `BuildFishnet` that the original bundle does
