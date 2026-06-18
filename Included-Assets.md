@@ -9,3 +9,11 @@ The ordering of the spawner objects determines the team — one team will have t
 ### Parkour Timers
 
 Using the prefabs under `Shared/Prefabs/Parkour` requires installing the TextMeshPro Unity package.
+
+### Ladders
+
+Change the sound of a ladder by setting its tag to `Ladder/Metal` or `Ladder/Chain` as desired.
+
+### Teleporters
+
+Teleporter configuration (i.e. orientation and propulsion power) is available on the `Teleporter_IN` GameObject within the `Teleporters` prefab.
