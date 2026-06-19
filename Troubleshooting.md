@@ -1,0 +1,2 @@
+### Stuck Preparing Bake
+If a bake is stuck at 1% while preparing with an indefinitely rising time estimate, you may need to **disable contribution to global illumination** on **all weapon spawner meshes**.
