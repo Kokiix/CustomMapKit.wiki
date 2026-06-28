@@ -16,4 +16,4 @@ Change the sound of a ladder by setting its tag to `Ladder/Metal` or `Ladder/Cha
 
 ### Teleporters
 
-Teleporter configuration (i.e. orientation and propulsion power) is available on the `Teleporter_IN` GameObject within the `Teleporters` prefab. Propulsion power **must be greater than 0** or else the teleporter will apply weird forces to the player. [Video example here](https://youtu.be/h_fNydvbHCg)
+Propulsion power **must be greater than 0** or else the teleporter will apply weird forces to the player. [Video example here](https://youtu.be/h_fNydvbHCg)
